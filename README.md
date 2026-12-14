@@ -3,6 +3,7 @@
 **Free to use — start with [`evidence-brief-template.md`](evidence-brief-template.md) in this repository.**
 Tool page: https://matya1406-coder.github.io/free-tools/executive-evidence-brief-customer-interv-5/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/executive-evidence-brief-customer-interv-5/
 More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+Repository: https://github.com/matya1406-coder/customer-interview-evidence-brief
 
 > ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
 > مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
