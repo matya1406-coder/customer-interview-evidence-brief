@@ -1,4 +1,13 @@
-# Executive evidence brief: customer interview summaries
+# Executive Evidence Brief — Customer Interview Summaries
+
+**Free to use — start with [`evidence-brief-template.md`](evidence-brief-template.md) in this repository.**
+Tool page: https://matya1406-coder.github.io/free-tools/executive-evidence-brief-customer-interv-5/ · Arabic: https://matya1406-coder.github.io/free-tools/ar/executive-evidence-brief-customer-interv-5/
+More free files: https://matya1406-coder.github.io/free-tools/smart-office/ · New free files first on Telegram: https://t.me/maktabak_alzaki
+
+> ملف مجاني جاهز للاستخدام داخل هذا المشروع، وملفات مجانية أكثر في
+> مكتبة مكتبك الذكي وقناة التيليجرام أعلاه.
+
+---
 
 ## Assumptions and boundaries
 
